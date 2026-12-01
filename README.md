@@ -1,6 +1,7 @@
 ### 👋 Hi, I'm David
 
 Versatilist software engineer focused on AI-adjacent products — voice agent orchestration, browser automation, and full-stack systems. B.S. Computer Science & Data Science, Saint Mary's College of California.
+---
 
 ### 🚀 What I'm Currently Working On
 - **[OmniShelf](https://github.com/DLC-17/OmniShelf):** A local-first, self-hosted media tracker for TV shows, movies, books, video games, music albums, and trading cards built with Go and Vite.
