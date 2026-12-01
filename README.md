@@ -1,23 +1,18 @@
-## 👋 Hi, I'm David
+### 👋 Hi, I'm David
 
 Versatilist software engineer focused on AI-adjacent products — voice agent orchestration, browser automation, and full-stack systems. B.S. Computer Science & Data Science, Saint Mary's College of California.
 
----
+### 🚀 What I'm Currently Working On
+- **[OmniShelf](https://github.com/DLC-17/OmniShelf):** A local-first, self-hosted media tracker for TV shows, movies, books, video games, music albums, and trading cards built with Go and Vite.
+- **Open Source:** Actively making open-source contributions to Open Peeps.
+- **Homelab:** Building and experimenting with a personal homelab environment for self-hosting and continuous learning.
 
-## 🚀 What I'm Currently Working On
+### 🛠️ What I've Built in Production
 
-*   **Reposition:** A Progressive Web App (PWA) designed to provide resources and support to help formerly incarcerated individuals successfully reintegrate into society.
-*   **Open Source:** Actively making open-source contributions to **Open Peeps**.
-*   **Homelab:** Building and experimenting with a personal homelab environment for self-hosting and continuous learning.
-
----
-
-## 🛠️ What I've Built in Production
-
-**Forward Deployed Engineer — Spoqen** *(founding technical hire)*
+**Forward Deployed Engineer — Spoqen** *(founding technical hire)*  
 Built Playwright-driven browser automation against a third-party system with no public API, and orchestrated Vapi voice agents directly on live customer systems. No existing playbook — designed the approach from scratch.
 
-**Human-in-the-Loop Engineer — Infinitus**
+**Human-in-the-Loop Engineer — Infinitus**  
 Monitored live production voice agent calls in real time, catching hallucinations and logic drift before they reached customers, and surfaced recurring failure patterns back to the engineering team.
 
 ---
